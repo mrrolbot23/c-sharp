@@ -1,0 +1,14 @@
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/bin/Debug/net10.0/StringCharacters
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/bin/Debug/net10.0/StringCharacters.deps.json
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/bin/Debug/net10.0/StringCharacters.runtimeconfig.json
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/bin/Debug/net10.0/StringCharacters.dll
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/bin/Debug/net10.0/StringCharacters.pdb
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.GeneratedMSBuildEditorConfig.editorconfig
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.AssemblyInfoInputs.cache
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.AssemblyInfo.cs
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.csproj.CoreCompileInputs.cache
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.dll
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/refint/StringCharacters.dll
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.pdb
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/StringCharacters.genruntimeconfig.cache
+/Users/edwin/RiderProjects/HelloWorld/StringCharacters/obj/Debug/net10.0/ref/StringCharacters.dll

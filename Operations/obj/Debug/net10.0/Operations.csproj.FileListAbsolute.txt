@@ -1,0 +1,14 @@
+/Users/edwin/RiderProjects/HelloWorld/Operations/bin/Debug/net10.0/Operations
+/Users/edwin/RiderProjects/HelloWorld/Operations/bin/Debug/net10.0/Operations.deps.json
+/Users/edwin/RiderProjects/HelloWorld/Operations/bin/Debug/net10.0/Operations.runtimeconfig.json
+/Users/edwin/RiderProjects/HelloWorld/Operations/bin/Debug/net10.0/Operations.dll
+/Users/edwin/RiderProjects/HelloWorld/Operations/bin/Debug/net10.0/Operations.pdb
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.GeneratedMSBuildEditorConfig.editorconfig
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.AssemblyInfoInputs.cache
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.AssemblyInfo.cs
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.csproj.CoreCompileInputs.cache
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.dll
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/refint/Operations.dll
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.pdb
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/Operations.genruntimeconfig.cache
+/Users/edwin/RiderProjects/HelloWorld/Operations/obj/Debug/net10.0/ref/Operations.dll
