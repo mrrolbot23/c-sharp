@@ -37,6 +37,8 @@
             bool isStudent = true;
 
             bool isEnrolled = false;
+
+            const int year = 2026;
             
             Console.ReadLine();
         }

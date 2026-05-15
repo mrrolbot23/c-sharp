@@ -14,6 +14,8 @@
 
             age += 12;
             Console.WriteLine(age);
+
+            int year;
             
             
             Console.WriteLine("Operations");
